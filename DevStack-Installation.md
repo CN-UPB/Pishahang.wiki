@@ -39,7 +39,10 @@ $ ./stack
 ```
 With the successful installation of devstack, you should access devstack dashboard via this link: ``http://<HOST_IP>/dashboard``
 
-### Step 3: Configure guest VM connectivity
+### Step 3: Create new user and project
+Login as admin user in domain Default and create a new user (e.g. pishahang) under the OpenStack dashboard menu Identity->User (Create User). **While creating the user also add a new project (e.g. pish-project, remember project and tenant is the same) and allocate the maximum number of resources for that project under Quotas tab (OpenStack Project Quotas). This is important otherwise the deployment of service from Sonata will fail. Also, give the admin role to the new user so that it has all the access otherwise the deployment may fail.**
+
+### Step 4: Configure guest VM connectivity
 
 At this point DevStack is running but connectivity of guest VMs is limited (No internet access, hence no downloading of software to run on guest VMs; one cannot ssh into guest VMs).
 To enable internet access from guest VMs an iptables rule needs to be added.
