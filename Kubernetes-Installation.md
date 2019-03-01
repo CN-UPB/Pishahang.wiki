@@ -112,7 +112,7 @@ $ kubectl apply -f access.yaml
 
 ```
 
-### Step 7: Install Kubernetes Metrics Server - it is used to retrieved monitoring data.
+### Step 6: Install Kubernetes Metrics Server - it is used to retrieved monitoring data.
 
 ```console
 $ git clone https://github.com/kubernetes-incubator/metrics-server.git
