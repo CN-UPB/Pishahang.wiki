@@ -1,1 +1,3 @@
 Welcome to the Pishahang wiki!
+
+Here you can find some information about the installation of [SONATA](https://github.com/CN-UPB/Pishahang/wiki/SONATA-Installation), [DevStack](https://github.com/CN-UPB/Pishahang/wiki/DevStack-Installation), and [Kubernetes](https://github.com/CN-UPB/Pishahang/wiki/Kubernetes-Installation). 
