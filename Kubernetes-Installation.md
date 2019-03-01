@@ -62,14 +62,8 @@ google/metallb/v0.7.3/manifests/metallb.yaml
 ```
 
 ``MetalLB`` needs additional information, like which pool of IP addresses to use and assign to ``Services``.
-``MetalLB`` configuration guide can be found [here](https://metallb.universe.tf/tutorial/layer2/#configure-metallb).
+To configure that please refer to [this](https://metallb.universe.tf/tutorial/layer2/#configure-metallb) website.
 
-```
-...
-addresses:
-  - 10.0.0.80-10.0.0.99
-...
-```
 ### Step 4: Allow spawning of Pods on the master node
 
 To enable spawning Pods on (this) master node:
