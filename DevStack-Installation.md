@@ -31,11 +31,14 @@ $ git checkout stable/ocata
 ```
 ### Step 2: Install DevStack
 
-Create a local.conf file in the devstack directory and populate it with the content of [this](https://github.com/CN-UPB/Pishahang/blob/master/osm/documentation/devstack/local.conf) file. Inside the file, Adapt ``HOST_IP`` to match the IP address of the network interface that should be used. You can also set different passwords for Devstack components. We use the ``PROVIDER``-network option where guests are spawned in the same network as the Devstack-controller (DHCP required, adapt ``NETWORK_GATEWAY`` and ``IPV4_ADDRS_SAFE_TO_USE`` accordingly). Then run the following command.
+Create a local.conf file in the devstack directory and populate it with the content of [this](https://github.com/CN-UPB/Pishahang/blob/master/osm/documentation/devstack/local.conf) file. Inside the file, lines 28-31, Ip addreses must be adopted to match the IP address of the network interface that should be used. Lines 44-48, you can set your desire password for different component of devstack. Lines 121-125 are related to devstack networking configuration.  We use the ``PROVIDER``-network option where guests are spawned in the same network as the Devstack-controller. Change the value of these elements as needed and save the file. Then run the following command.
 
 ```console
 $ ./stack
+## This can take 20+ minutes.
 ```
+With the successful installation of devstack, you should access devstack dashboard via this link: ``http://<HOST_IP>/dashboard``
+
 ### Step 3: Configure guest VM connectivity
 
 At this point DevStack is running but connectivity of guest VMs is limited (No internet access, hence no downloading of software to run on guest VMs; one cannot ssh into guest VMs).
