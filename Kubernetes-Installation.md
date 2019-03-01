@@ -30,10 +30,9 @@ $ apt-mark hold kubelet kubeadm kubectl
 
 ```console
 $ swapoff -a
-# This can take 10+ minutes
 $ kubeadm init --apiserver-bind-port 443
+## This can take 10+ minutes
 ```
-
 
 To allow running ``kubectl`` as non-``root`` user switch to that user and run:
 
@@ -44,32 +43,21 @@ $ sudo chown $(id -u):$(id -g) $HOME/.kube/config
 $ export KUBECONFIG=$HOME/.kube/config
 ```
 
-### Step 3: Install and configure networking
-
-Install Pod Network Add-On ``Weave Net``:
-
-```console
-$ sysctl net.bridge.bridge-nf-call-iptables=1
-$ kubectl apply -f "https://cloud.weave.works/k8s/net?\
-k8s-version=$(kubectl version | base64 | tr -d '\n')"
-```
-
-Install ``MetalLB``: it exposes Pods to the outside world (e.g., reachability from other VMs in the chain) by assigning an IP address to each ``Service`` with ``type = 'LoadBalancer'``.
-
-```console
-$ kubectl apply -f https://raw.githubusercontent.com/\
-google/metallb/v0.7.3/manifests/metallb.yaml
-```
-
-``MetalLB`` needs additional information, like which pool of IP addresses to use and assign to ``Services``.
-To configure that please refer to [this](https://metallb.universe.tf/tutorial/layer2/#configure-metallb) website.
-
-### Step 4: Allow spawning of Pods on the master node
+### Step 3: Allow spawning of Pods on the master node
 
 To enable spawning Pods on (this) master node:
 
 ```console
 $ kubectl taint nodes --all node-role.kubernetes.io/master-
+```
+
+
+### Step 4: Install Kubernetes Metrics Server - it is used to retrieved monitoring data.
+
+```console
+$ git clone https://github.com/kubernetes-incubator/metrics-server.git
+$ cd metrics-server
+$ kubectl create -f deploy/1.8+/
 ```
 
 ### Step 5: Install Kubernetes dashboard
@@ -96,10 +84,22 @@ $ kubectl apply -f access.yaml
 
 ```
 
-### Step 6: Install Kubernetes Metrics Server - it is used to retrieved monitoring data.
+### Step 3: Install and configure networking
+
+Install Pod Network Add-On ``Weave Net``:
 
 ```console
-$ git clone https://github.com/kubernetes-incubator/metrics-server.git
-$ cd metrics-server
-$ kubectl create -f deploy/1.8+/
+$ sysctl net.bridge.bridge-nf-call-iptables=1
+$ kubectl apply -f "https://cloud.weave.works/k8s/net?\
+k8s-version=$(kubectl version | base64 | tr -d '\n')"
 ```
+
+Install ``MetalLB``: it exposes Pods to the outside world (e.g., reachability from other VMs in the chain) by assigning an IP address to each ``Service`` with ``type = 'LoadBalancer'``.
+
+```console
+$ kubectl apply -f https://raw.githubusercontent.com/\
+google/metallb/v0.7.3/manifests/metallb.yaml
+```
+
+``MetalLB`` needs additional information, like which pool of IP addresses to use and assign to ``Services``.
+To configure that please refer to [this](https://metallb.universe.tf/tutorial/layer2/#configure-metallb) webpage.
