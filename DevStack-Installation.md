@@ -31,10 +31,7 @@ $ git checkout stable/ocata
 ```
 ### Step 2: Install DevStack
 
-Adapt ``HOST_IP`` to match the IP address of the network interface that should be used!
-
-
-Alternatively, to use the ``PROVIDER``-network option where guests are spawned in the same network as the Devstack-controller (DHCP required, adapt ``NETWORK_GATEWAY`` and ``IPV4_ADDRS_SAFE_TO_USE`` accordingly):
+Please use this configuration file for installation. Adapt ``HOST_IP`` to match the IP address of the network interface that should be used. Also, you can set different passwords for Devstack component in this configuration file. We use the ``PROVIDER``-network option where guests are spawned in the same network as the Devstack-controller (DHCP required, adapt ``NETWORK_GATEWAY`` and ``IPV4_ADDRS_SAFE_TO_USE`` accordingly):
 
 
 ### Step 3: Configure guest VM connectivity
