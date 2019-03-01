@@ -24,12 +24,13 @@ The rest of the commands should be run by the non-root user account.
 ```bash
 $ git clone https://github.com/CN-UPB/Pishahang.git
 $ cd Pishahang/son-install
+$ mkdir ~/.ssh
 $ echo sonata | tee ~/.ssh/.vault_pass
 ```
 
 ##### Start installation
 
-Replace "\<your\_ip4\_address\>" with the IP address that SONATA GUI and BSS should be available at (the IP addresse that is publicly accessible).
+Replace "\<your\_ip4\_address\>" with the IP address that SONATA GUI and BSS should be available at (the IP address that is publicly accessible).
 
 ```bash
 $ ansible-playbook utils/deploy/sp.yml -e \
