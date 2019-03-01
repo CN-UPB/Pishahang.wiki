@@ -63,14 +63,14 @@ $ kubectl create -f deploy/1.8+/
 ### Step 5: Install Kubernetes dashboard
 
 ```console
-## the dashboard.yaml file can be found [here](https://github.com/CN-UPB/Pishahang/blob/master/osm/documentation/kubernetes-files/dashboard.yaml)
+## "dashboard.yaml" can be found [here](https://github.com/CN-UPB/Pishahang/blob/master/osm/documentation/kubernetes-files/dashboard.yaml)
 $ kubectl apply -f dashboard.yaml
 ## Dashboard can be accessed on this link: https://<master-ip>:<port>
 ## "master-ip" is the IP address of the k8 host. "port" can be retrieved by running the following command
 $ kubectl -n kube-system get service kubernetes-dashboard
 ## To login to the dashboard you need a token which can be retrieved by running the following command
 $ kubectl describe secret 
-# To have full access to the dashboard run the following command. "access.yaml" file can be found [here](https://github.com/CN-UPB/Pishahang/blob/master/osm/documentation/kubernetes-files/access.yaml)
+## To have full access to the dashboard run the following command. "access.yaml" can be found [here](https://github.com/CN-UPB/Pishahang/blob/master/osm/documentation/kubernetes-files/access.yaml)
 $ kubectl apply -f access.yaml
 ```
 
