@@ -31,7 +31,7 @@ $ git checkout stable/ocata
 ```
 ### Step 2: Install DevStack
 
-Create a local.conf file in the devstack directory and populate it with the content of [this](https://github.com/CN-UPB/Pishahang/blob/master/osm/documentation/devstack/local.conf) file. Inside the file, lines 28-31, Ip addreses must be adopted to match the IP address of the network interface that should be used. Lines 44-48, you can set your desire password for different component of devstack. Lines 121-125 are related to devstack networking configuration.  We use the ``PROVIDER``-network option where guests are spawned in the same network as the Devstack-controller. Change the value of these elements as needed and save the file. Then run the following command.
+Create a local.conf file in the devstack directory and populate it with the content of [this](https://github.com/CN-UPB/Pishahang/blob/master/osm/documentation/devstack/local.conf) file. Inside the file, lines 28-31, Ip addreses must be adapted to match the IP address of the network interface that should be used. Lines 44-48, you can set your desired password for different components of devstack. Lines 121-125 are related to devstack networking configuration.  We use the ``PROVIDER``-network option where guests are spawned in the same network as the Devstack-controller. Change the value of these elements as needed and save the file. Then run the following command.
 
 ```console
 $ ./stack
@@ -79,7 +79,7 @@ $ openstack network list
 #### Reboot
 
 After a reboot of the machine DevStack will not run anymore.
-Login as user ``stack`` an re-run
+Login as user ``stack`` and re-run
 
 ```console
 $ /opt/stack/devstack/stack.sh
