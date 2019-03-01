@@ -54,10 +54,7 @@ $ kubectl apply -f "https://cloud.weave.works/k8s/net?\
 k8s-version=$(kubectl version | base64 | tr -d '\n')"
 ```
 
-
-``MetalLB`` exposes Pods to the outside world (e.g., reachability from other VMs in the chain) by assigning an IP address to each ``Service`` with ``type = 'LoadBalancer'``.
-
-Install ``MetalLB``:
+Install ``MetalLB``: it exposes Pods to the outside world (e.g., reachability from other VMs in the chain) by assigning an IP address to each ``Service`` with ``type = 'LoadBalancer'``.
 
 ```console
 $ kubectl apply -f https://raw.githubusercontent.com/\
@@ -65,14 +62,7 @@ google/metallb/v0.7.3/manifests/metallb.yaml
 ```
 
 ``MetalLB`` needs additional information, like which pool of IP addresses to use and assign to ``Services``.
-These settings are provided by applying ``metallb-config.yaml``:
-
-```console
-$ kubectl apply -f metallb-config.yaml
-```
-
-If multiple Kubernetes clusters are used then each cluster should use a different pool of IP addresses to avoid overlapping.
-In ``metallb-config.yaml`` adapt this part accordingly:
+``MetalLB`` configuration guide can be found [here](https://metallb.universe.tf/tutorial/layer2/#configure-metallb).
 
 ```
 ...
