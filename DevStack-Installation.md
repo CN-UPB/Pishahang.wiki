@@ -29,9 +29,6 @@ $ git clone https://git.openstack.org/openstack-dev/devstack
 $ cd devstack
 $ git checkout stable/ocata
 ```
- 
-\pagebreak
-
 ### Step 2: Install DevStack
 
 Adapt ``HOST_IP`` to match the IP address of the network interface that should be used!
