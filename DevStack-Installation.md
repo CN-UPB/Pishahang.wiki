@@ -34,7 +34,7 @@ $ git checkout stable/ocata
 Create a local.conf file in the devstack directory and populate it with the content of [this](https://github.com/CN-UPB/Pishahang/blob/master/osm/documentation/devstack/local.conf) file. Inside the file, lines 28-31, Ip addreses must be adapted to match the IP address of the network interface that should be used. Lines 44-48, you can set your desired password for different components of devstack. Lines 121-125 are related to devstack networking configuration.  We use the ``PROVIDER``-network option where guests are spawned in the same network as the Devstack-controller. Change the value of these elements wherever needed and save the file. Then run the following command.
 
 ```console
-$ ./stack
+$ ./stack.sh
 ## This can take 20+ minutes.
 ```
 With the successful installation of devstack, you should access devstack dashboard via this link: ``http://<HOST_IP>/dashboard``
