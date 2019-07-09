@@ -60,7 +60,27 @@ $ cd metrics-server
 $ kubectl create -f deploy/1.8+/
 ```
 
-### Step 5: Install Kubernetes dashboard
+### Step 5: Install and configure networking
+
+Install Pod Network Add-On ``Weave Net``:
+
+```console
+$ sysctl net.bridge.bridge-nf-call-iptables=1
+$ kubectl apply -f "https://cloud.weave.works/k8s/net?\
+k8s-version=$(kubectl version | base64 | tr -d '\n')"
+```
+
+Install ``MetalLB``: it exposes Pods to the outside world (e.g., reachability from other VMs in the chain) by assigning an IP address to each ``Service`` with ``type = 'LoadBalancer'``.
+
+```console
+$ kubectl apply -f https://raw.githubusercontent.com/\
+google/metallb/v0.7.3/manifests/metallb.yaml
+```
+
+``MetalLB`` needs additional information, like which pool of IP addresses to use and assign to ``Services``.
+To configure that please refer to [this](https://metallb.universe.tf/tutorial/layer2/#configure-metallb) webpage.
+
+### Step 6: Install Kubernetes dashboard
 
 Run the following command. "dashboard.yaml" can be found [here](https://github.com/CN-UPB/Pishahang/blob/master/osm/documentation/kubernetes-files/dashboard.yaml)
 
@@ -80,23 +100,3 @@ To have full access to the dashboard run the following command. "access.yaml" ca
 ```console
 $ kubectl apply -f access.yaml
 ```
-
-### Step 6: Install and configure networking
-
-Install Pod Network Add-On ``Weave Net``:
-
-```console
-$ sysctl net.bridge.bridge-nf-call-iptables=1
-$ kubectl apply -f "https://cloud.weave.works/k8s/net?\
-k8s-version=$(kubectl version | base64 | tr -d '\n')"
-```
-
-Install ``MetalLB``: it exposes Pods to the outside world (e.g., reachability from other VMs in the chain) by assigning an IP address to each ``Service`` with ``type = 'LoadBalancer'``.
-
-```console
-$ kubectl apply -f https://raw.githubusercontent.com/\
-google/metallb/v0.7.3/manifests/metallb.yaml
-```
-
-``MetalLB`` needs additional information, like which pool of IP addresses to use and assign to ``Services``.
-To configure that please refer to [this](https://metallb.universe.tf/tutorial/layer2/#configure-metallb) webpage.
