@@ -23,7 +23,7 @@ The rest of the commands should be run by the non-root user account.
 
 ```bash
 $ git clone https://github.com/CN-UPB/Pishahang.git
-$ cd Pishahang/son-install
+$ cd Pishahang/pish-install
 $ mkdir ~/.ssh
 $ echo sonata | tee ~/.ssh/.vault_pass
 ```
