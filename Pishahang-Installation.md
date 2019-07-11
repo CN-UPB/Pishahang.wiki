@@ -1,4 +1,4 @@
-This installtion has only been tested on Ubuntu 16.04, however, if Ansible, Docker and Git are available, other distributions should work as well. This guide uses a clean Ubuntu 16.04 installation.
+This installation has only been tested on Ubuntu 16.04, however, if Ansible, Docker and Git are available, other distributions should work as well. This guide uses a clean Ubuntu 16.04 installation.
 
 #### Minimum Requirements
 
@@ -39,4 +39,4 @@ $ ansible-playbook utils/deploy/sp.yml -e \
 
 ##### Verify installation
 
-Open your browser and navigate to http://public_ip. Login using the username sonata and password 1234. If the installation was successful, you should now see the dashboard of the service platform.
+Open your browser and navigate to http://public_ip. Log in using the username sonata and password 1234. If the installation was successful, you should now see the dashboard of the service platform.
