@@ -78,7 +78,7 @@ google/metallb/v0.7.3/manifests/metallb.yaml
 ```
 
 ``MetalLB`` needs additional information, like which pool of IP addresses to use and assign to ``Services``.
-To configure that please refer to [this](https://metallb.universe.tf/tutorial/layer2/#configure-metallb) webpage.
+To configure that please refer to [this](https://metallb.universe.tf/configuration/) webpage.
 
 ### Step 6: Install Kubernetes dashboard
 
