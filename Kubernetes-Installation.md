@@ -91,10 +91,19 @@ Dashboard can be accessed on this link: ``https://<master-ip>:<port>`` . "master
 ```console
 $ kubectl -n kube-system get service kubernetes-dashboard
 ```
-To login to the dashboard you need a token which can be retrieved by running the following command.
+To login to the dashboard, you need a token which can be retrieved by running the following command.
 ```console
 $ kubectl describe secret
 ```
+An example result is like the following:
+
+```console
+NAME                   TYPE       CLUSTER-IP       EXTERNAL-IP   PORT(S)         AGE
+kubernetes-dashboard   NodePort   10.110.204.212   <none>        443:31429/TCP   23h
+
+``` 
+In this example, the port number that should be used is `31429`.
+
 
 To have full access to the dashboard run the following command. "access.yaml" can be found [here](https://github.com/CN-UPB/Pishahang/blob/master/osm/documentation/kubernetes-files/access.yaml)
 ```console
