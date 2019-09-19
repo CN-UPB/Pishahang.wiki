@@ -87,13 +87,9 @@ Run the following command. "dashboard.yaml" can be found [here](https://github.c
 ```console
 $ kubectl apply -f dashboard.yaml
 ```
-Dashboard can be accessed on this link: ``https://<master-ip>:<port>`` . "master-ip" is the IP address of the k8 host and "port" can be retrieved by running the following command
+The dashboard can be accessed on this link: ``https://<master-ip>:<port>`` . "master-ip" is the IP address of the k8 host and "port" can be retrieved by running the following command
 ```console
-$ kubectl -n kube-system get service kubernetes-dashboard
-```
-To login to the dashboard, you need a token which can be retrieved by running the following command.
-```console
-$ kubectl describe secret
+$ kubectl -n Kube-system get service kubernetes-dashboard
 ```
 An example result is like the following:
 
@@ -104,7 +100,10 @@ kubernetes-dashboard   NodePort   10.110.204.212   <none>        443:31429/TCP  
 ``` 
 In this example, the port number that should be used is `31429`.
 
-
+To login to the dashboard, you need a token which can be retrieved by running the following command.
+```console
+$ kubectl describe secret
+```
 To have full access to the dashboard run the following command. "access.yaml" can be found [here](https://github.com/CN-UPB/Pishahang/blob/master/osm/documentation/kubernetes-files/access.yaml)
 ```console
 $ kubectl apply -f access.yaml
