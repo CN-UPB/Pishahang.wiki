@@ -89,7 +89,7 @@ $ kubectl apply -f dashboard.yaml
 ```
 The dashboard can be accessed on this link: ``https://<master-ip>:<port>`` . "master-ip" is the IP address of the k8 host and "port" can be retrieved by running the following command
 ```console
-$ kubectl -n Kube-system get service kubernetes-dashboard
+$ kubectl -n kube-system get service kubernetes-dashboard
 ```
 An example result is like the following:
 
