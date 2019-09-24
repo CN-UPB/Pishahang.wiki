@@ -11,9 +11,8 @@
 
 ### Step 1: Prerequisites
 
-Run as ``root``
-
 ```console
+$ sudo -s
 $ apt-get update
 $ apt-get install -y docker.io
 $ apt-get update && apt-get install -y apt-transport-https curl
@@ -24,6 +23,7 @@ EOF
 $ apt-get update
 $ apt-get install -y kubelet kubeadm kubectl
 $ apt-mark hold kubelet kubeadm kubectl
+$ exit
 ```
 
 ### Step 2: Install Kubernetes
