@@ -65,7 +65,7 @@ $ kubectl create -f deploy/1.8+/
 Install Pod Network Add-On ``Weave Net``:
 
 ```console
-$ sysctl net.bridge.bridge-nf-call-iptables=1
+$ sudo sysctl net.bridge.bridge-nf-call-iptables=1
 $ kubectl apply -f "https://cloud.weave.works/k8s/net?\
 k8s-version=$(kubectl version | base64 | tr -d '\n')"
 ```
