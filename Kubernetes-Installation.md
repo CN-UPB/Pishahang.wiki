@@ -29,8 +29,8 @@ $ exit
 ### Step 2: Install Kubernetes
 
 ```console
-$ swapoff -a
-$ kubeadm init --apiserver-bind-port 443
+$ sudo swapoff -a
+$ sudo kubeadm init --apiserver-bind-port 443
 ## This can take 10+ minutes
 ```
 
