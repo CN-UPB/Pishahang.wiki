@@ -21,7 +21,7 @@ $ cat <<EOF >/etc/apt/sources.list.d/kubernetes.list
 deb https://apt.kubernetes.io/ kubernetes-xenial main
 EOF
 $ apt-get update
-$ apt-get install -y kubelet kubeadm kubectl
+$ apt-get install -qy kubelet=1.15.3-00 kubeadm=1.15.3-00 kubectl=1.15.3-00
 $ apt-mark hold kubelet kubeadm kubectl
 $ exit
 ```
@@ -58,6 +58,7 @@ $ kubectl taint nodes --all node-role.kubernetes.io/master-
 $ git clone https://github.com/kubernetes-incubator/metrics-server.git
 $ cd metrics-server
 $ kubectl create -f deploy/1.8+/
+$ cd
 ```
 
 ### Step 5: Install and configure networking
