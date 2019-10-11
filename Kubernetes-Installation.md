@@ -30,6 +30,7 @@ $ exit
 
 ```console
 $ sudo swapoff -a
+$ sudo sed -i '/ swap / s/^/#/' /etc/fstab
 $ sudo kubeadm init --apiserver-bind-port 443
 ## This can take 10+ minutes
 ```
