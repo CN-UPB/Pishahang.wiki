@@ -2,23 +2,23 @@
 
 ## Complex services
 ### List of complex services NSDs: 
-`curl -X GET -H "Content-Type: application/json" http://<Pishahang_IP>:4002/catalogues/api/v2/complex-service`
+`curl -X GET -H "Content-Type: application/json" http://<Pishahang_IP>:4002/catalogues/api/v2/complex-services`
 
 ### Onboard a complex service NSD:
-`curl -X POST -H "Content-Type: application/json" -d "@<nsd_file_name>.json" http://<Pishahang_IP>:4002/catalogues/api/v2/complex-service`
+`curl -X POST -H "Content-Type: application/json" -d "@<nsd_file_name>.json" http://<Pishahang_IP>:4002/catalogues/api/v2/complex-services`
 
 ### Delete a complex service NSD:
-`curl -X DELETE -H "Content-Type: application/json" http://<Pishahang_IP>:4002/catalogues/api/v2/complex-service/<Service_UUID>`
+`curl -X DELETE -H "Content-Type: application/json" http://<Pishahang_IP>:4002/catalogues/api/v2/complex-services/<Service_UUID>`
 
 ## Network services
 ### List of network services NSDs: 
-`curl -X GET -H "Content-Type: application/json" http://<Pishahang_IP>:4002/catalogues/api/v2/network-service`
+`curl -X GET -H "Content-Type: application/json" http://<Pishahang_IP>:4002/catalogues/api/v2/network-services`
 
 ### Onboard a network service NSD:
-`curl -X POST -H "Content-Type: application/json" -d "@<nsd_file_name>.json" http://<Pishahang_IP>:4002/catalogues/api/v2/network-service`
+`curl -X POST -H "Content-Type: application/json" -d "@<nsd_file_name>.json" http://<Pishahang_IP>:4002/catalogues/api/v2/network-services`
 
 ### Delete a network service NSD:
-`curl -X DELETE -H "Content-Type: application/json" http://<Pishahang_IP>:4002/catalogues/api/v2/network-service/<Service_UUID>`
+`curl -X DELETE -H "Content-Type: application/json" http://<Pishahang_IP>:4002/catalogues/api/v2/network-services/<Service_UUID>`
 
 ## VM-based Network Functions
 ### List of VNFDs: 
