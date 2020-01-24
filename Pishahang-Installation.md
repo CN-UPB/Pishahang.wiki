@@ -64,7 +64,7 @@ After the setup has completed, make sure to [verify your installation](#verify-i
 On a clean Ubuntu (>=16.04) VM for development, just run
 
 ```bash
-$ sudo apt install -y curl
+$ sudo apt install -y curl git
 $ curl -fsSL https://get.docker.com -o get-docker.sh
 $ sudo sh get-docker.sh
 $ sudo curl -L "https://github.com/docker/compose/releases/download/1.25.3/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
