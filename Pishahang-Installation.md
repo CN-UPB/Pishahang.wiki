@@ -76,7 +76,7 @@ On any other machine or in production, follow the official installation instruct
 #### Clone repository and set up environment
 
 ```bash
-$ git clone git@github.com:CN-UPB/Pishahang.git && cd Pishahang
+$ git clone https://github.com/CN-UPB/Pishahang.git && cd Pishahang
 ```
 
 After that, find out your installation machine's public IP (the one that SONATA GUI and BSS should be available at), and run
