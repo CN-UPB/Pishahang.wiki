@@ -89,7 +89,11 @@ This creates a local .env file that will be used by Docker Compose.
 
 #### Start Pishahang
 
-Finally, you can set up and start Pishahang by issuing `sudo docker-compose up -d`.
+Finally, you can set up and start Pishahang:
+```bash
+$ sudo docker-compose pull
+$ sudo docker-compose up -d
+```
 
 ## Verify installation
 
