@@ -1,1 +1,1 @@
-The wiki has moved (except for the deprecated Service Descriptors APIs page). The new documentation can be found [here](https://pishahang.readthedocs.io/).
+The wiki has moved (except for the deprecated Service descriptor APIs page). The new documentation can be found [here](https://pishahang.readthedocs.io/).
